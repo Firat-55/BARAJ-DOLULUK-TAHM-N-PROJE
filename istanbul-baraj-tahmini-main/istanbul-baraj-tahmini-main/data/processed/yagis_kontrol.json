@@ -1,0 +1,621 @@
+{
+  "kontroller": [
+    {
+      "bolum": "Yağış",
+      "kontrol": "Tarih aralığı ve gün sürekliliği",
+      "durum": "Tamam",
+      "aciklama": "4797 satır, 01.01.2011 - 18.02.2024; eksik gün 0, tekrarlanan gün 0."
+    },
+    {
+      "bolum": "Yağış",
+      "kontrol": "Doluluk verisiyle zaman kapsamı",
+      "durum": "Uyarı",
+      "aciklama": "Yağış/tüketim 01.01.2011'de başlıyor, doluluk 23.10.2000'de. Düşünülen 2009-2024 alt kümesinin 2009-2010 kısmı için yağış ve tüketim yok."
+    },
+    {
+      "bolum": "Yağış",
+      "kontrol": "Eksik ve negatif değer",
+      "durum": "Tamam",
+      "aciklama": "10 baraj sütununda eksik 0, negatif 0. Tamamen boş sütun: ['Unnamed: 11'] (yok sayıldı)."
+    },
+    {
+      "bolum": "Yağış",
+      "kontrol": "Aşırı günlük yağış (> 100)",
+      "durum": "Tamam",
+      "aciklama": "En yüksek 178.2 (Sazlıdere, 09.07.2022). 19 hücre 100'u aşıyor; 19 tanesinde aynı gün başka bir baraj ya da Open-Meteo (+-1 gün) da en az 20 gösteriyor, yani gerçek fırtına günleri."
+    },
+    {
+      "bolum": "Yağış",
+      "kontrol": "Yağış birimi",
+      "durum": "Uyarı",
+      "aciklama": "Meta veri metni 'kg/m3' diyor, datastore sütun etiketleri 'Günlük Yağış Oranı (%)' diyor (9 sütun). İkisi de değerlerle uyuşmuyor. Tam yıllarda (2011-2023) baraj ortalaması yıllık 785, Open-Meteo 757 (oran 1.04); günlük maks 178, yüzde olamaz. Sonuç: birim mm (= kg/m2)."
+    },
+    {
+      "bolum": "Yağış",
+      "kontrol": "Open-Meteo ile uyum (aylık toplam korelasyonu)",
+      "durum": "Tamam",
+      "aciklama": "Barajlara göre en iyi uyan nokta ile r = 0.75 - 0.83. Büyük dört: Ömerli 0.82, Darlık 0.81, Terkos 0.83, Büyükçekmece 0.83. Open-Meteo noktaları yaklaşık koordinatlı model verisi; birebir eşitlik beklenmez."
+    },
+    {
+      "bolum": "Tüketim",
+      "kontrol": "Tüketim: aralık ve eksik",
+      "durum": "Tamam",
+      "aciklama": "1.949.139 - 3.568.056 m3/gün, ortalama 2.737.182; eksik 0, sıfır/negatif 0."
+    },
+    {
+      "bolum": "Tüketim",
+      "kontrol": "Tüketim: yıllık trend",
+      "durum": "Tamam",
+      "aciklama": "Yıllık ortalama 2.26 milyon m3/gün (2011) -> 3.06 milyon (2023); 12/12 yılda artış, ani kırılma yok."
+    },
+    {
+      "bolum": "Tüketim",
+      "kontrol": "Tüketim: kopyalanmış dolgu değerleri",
+      "durum": "Uyarı",
+      "aciklama": "4 gün kendinden 1-7 gün önceki bir değerin birebir kopyası: 04.01.2011, 05.01.2011, 06.01.2011, 07.01.2011. 01-07.01.2011 haftasi 3 günlük periyotla tekrar ediyor, dolgu veri gibi."
+    },
+    {
+      "bolum": "Tüketim",
+      "kontrol": "Tüketim: aykırı günler (15 günlük medyandan > %15)",
+      "durum": "Uyarı",
+      "aciklama": "11 gün, hepsi düşüş yönünde (en büyük %21). Bayram/arıza gibi gerçek olaylar olabilir; doğrulanamadı."
+    }
+  ],
+  "aralik": "01.01.2011 - 18.02.2024",
+  "birim": "mm (= kg/m2)",
+  "meta_metin": "İstanbul Barajlarına düşen günlük toplam yağış (kg/m3) ve tüketim miktarlarını 10 adet baraj özelinde günlük olarak içeren veri setidir.",
+  "meta_yuzde_etiket_ornek": [
+    "Ömerli Barajına Düşen Günlük Yağış Oranı (%) / Daily Precipitation Rate on Ömerli Dam (%)",
+    "Darlık Barajına Düşen Günlük Yağış Oranı (%) / Daily Precipitation Rate on Darlık Dam (%)"
+  ],
+  "yillik_toplam": {
+    "2011": {
+      "Alibey": 539.6,
+      "Buyukcekmece": 437.7,
+      "Darlik": 497.4,
+      "Elmali": 507.6,
+      "Istrancalar": 1145.4,
+      "Kazandere": 1000.0,
+      "Omerli": 460.1,
+      "Pabucdere": 1106.9,
+      "Sazlidere": 509.0,
+      "Terkos": 783.6
+    },
+    "2012": {
+      "Alibey": 839.7,
+      "Buyukcekmece": 610.6,
+      "Darlik": 980.0,
+      "Elmali": 751.1,
+      "Istrancalar": 813.7,
+      "Kazandere": 1034.8,
+      "Omerli": 790.3,
+      "Pabucdere": 1036.3,
+      "Sazlidere": 567.3,
+      "Terkos": 844.0
+    },
+    "2013": {
+      "Alibey": 496.9,
+      "Buyukcekmece": 446.9,
+      "Darlik": 557.0,
+      "Elmali": 430.6,
+      "Istrancalar": 819.2,
+      "Kazandere": 709.7,
+      "Omerli": 436.7,
+      "Pabucdere": 777.0,
+      "Sazlidere": 445.6,
+      "Terkos": 702.3
+    },
+    "2014": {
+      "Alibey": 970.2,
+      "Buyukcekmece": 607.2,
+      "Darlik": 881.5,
+      "Elmali": 647.4,
+      "Istrancalar": 1268.4,
+      "Kazandere": 1351.1,
+      "Omerli": 813.8,
+      "Pabucdere": 1363.6,
+      "Sazlidere": 829.3,
+      "Terkos": 1270.4
+    },
+    "2015": {
+      "Alibey": 665.1,
+      "Buyukcekmece": 558.7,
+      "Darlik": 899.0,
+      "Elmali": 763.4,
+      "Istrancalar": 757.6,
+      "Kazandere": 914.6,
+      "Omerli": 806.4,
+      "Pabucdere": 782.0,
+      "Sazlidere": 584.3,
+      "Terkos": 774.8
+    },
+    "2016": {
+      "Alibey": 816.1,
+      "Buyukcekmece": 521.3,
+      "Darlik": 957.4,
+      "Elmali": 785.1,
+      "Istrancalar": 637.9,
+      "Kazandere": 1013.2,
+      "Omerli": 807.9,
+      "Pabucdere": 814.8,
+      "Sazlidere": 667.4,
+      "Terkos": 762.0
+    },
+    "2017": {
+      "Alibey": 785.3,
+      "Buyukcekmece": 641.1,
+      "Darlik": 811.5,
+      "Elmali": 700.7,
+      "Istrancalar": 1010.4,
+      "Kazandere": 1343.2,
+      "Omerli": 711.2,
+      "Pabucdere": 1092.4,
+      "Sazlidere": 604.8,
+      "Terkos": 895.4
+    },
+    "2018": {
+      "Alibey": 723.5,
+      "Buyukcekmece": 767.9,
+      "Darlik": 814.4,
+      "Elmali": 546.3,
+      "Istrancalar": 1021.1,
+      "Kazandere": 1025.6,
+      "Omerli": 842.0,
+      "Pabucdere": 858.6,
+      "Sazlidere": 866.9,
+      "Terkos": 1042.7
+    },
+    "2019": {
+      "Alibey": 574.3,
+      "Buyukcekmece": 447.2,
+      "Darlik": 648.6,
+      "Elmali": 415.8,
+      "Istrancalar": 614.4,
+      "Kazandere": 604.8,
+      "Omerli": 583.3,
+      "Pabucdere": 584.8,
+      "Sazlidere": 482.9,
+      "Terkos": 586.9
+    },
+    "2020": {
+      "Alibey": 797.4,
+      "Buyukcekmece": 792.2,
+      "Darlik": 637.7,
+      "Elmali": 787.7,
+      "Istrancalar": 708.6,
+      "Kazandere": 643.3,
+      "Omerli": 904.3,
+      "Pabucdere": 712.3,
+      "Sazlidere": 676.3,
+      "Terkos": 874.1
+    },
+    "2021": {
+      "Alibey": 818.8,
+      "Buyukcekmece": 707.2,
+      "Darlik": 1112.9,
+      "Elmali": 904.2,
+      "Istrancalar": 946.2,
+      "Kazandere": 910.0,
+      "Omerli": 1138.9,
+      "Pabucdere": 911.9,
+      "Sazlidere": 621.0,
+      "Terkos": 988.7
+    },
+    "2022": {
+      "Alibey": 783.0,
+      "Buyukcekmece": 650.0,
+      "Darlik": 908.8,
+      "Elmali": 727.1,
+      "Istrancalar": 879.0,
+      "Kazandere": 911.7,
+      "Omerli": 687.1,
+      "Pabucdere": 775.7,
+      "Sazlidere": 845.6,
+      "Terkos": 851.2
+    },
+    "2023": {
+      "Alibey": 731.1,
+      "Buyukcekmece": 707.2,
+      "Darlik": 955.4,
+      "Elmali": 923.5,
+      "Istrancalar": 846.7,
+      "Kazandere": 880.7,
+      "Omerli": 807.6,
+      "Pabucdere": 750.6,
+      "Sazlidere": 821.2,
+      "Terkos": 1021.2
+    },
+    "2024": {
+      "Alibey": 141.4,
+      "Buyukcekmece": 162.0,
+      "Darlik": 221.4,
+      "Elmali": 154.9,
+      "Istrancalar": 177.3,
+      "Kazandere": 126.9,
+      "Omerli": 162.5,
+      "Pabucdere": 179.6,
+      "Sazlidere": 212.7,
+      "Terkos": 166.4
+    }
+  },
+  "yillik_gun_sayisi": {
+    "2011": 365,
+    "2012": 366,
+    "2013": 365,
+    "2014": 365,
+    "2015": 365,
+    "2016": 366,
+    "2017": 365,
+    "2018": 365,
+    "2019": 365,
+    "2020": 366,
+    "2021": 365,
+    "2022": 365,
+    "2023": 365,
+    "2024": 49
+  },
+  "openmeteo_yillik": {
+    "2000": {
+      "istanbul_merkez_mm": 650.8,
+      "omerli_yaklasik_mm": 697.5,
+      "terkos_yaklasik_mm": 589.3
+    },
+    "2001": {
+      "istanbul_merkez_mm": 688.0,
+      "omerli_yaklasik_mm": 701.4,
+      "terkos_yaklasik_mm": 768.1
+    },
+    "2002": {
+      "istanbul_merkez_mm": 618.4,
+      "omerli_yaklasik_mm": 655.3,
+      "terkos_yaklasik_mm": 608.9
+    },
+    "2003": {
+      "istanbul_merkez_mm": 635.1,
+      "omerli_yaklasik_mm": 626.0,
+      "terkos_yaklasik_mm": 708.0
+    },
+    "2004": {
+      "istanbul_merkez_mm": 570.0,
+      "omerli_yaklasik_mm": 594.5,
+      "terkos_yaklasik_mm": 566.2
+    },
+    "2005": {
+      "istanbul_merkez_mm": 827.3,
+      "omerli_yaklasik_mm": 871.9,
+      "terkos_yaklasik_mm": 755.8
+    },
+    "2006": {
+      "istanbul_merkez_mm": 587.3,
+      "omerli_yaklasik_mm": 591.8,
+      "terkos_yaklasik_mm": 633.5
+    },
+    "2007": {
+      "istanbul_merkez_mm": 481.0,
+      "omerli_yaklasik_mm": 496.1,
+      "terkos_yaklasik_mm": 484.7
+    },
+    "2008": {
+      "istanbul_merkez_mm": 557.0,
+      "omerli_yaklasik_mm": 595.8,
+      "terkos_yaklasik_mm": 531.3
+    },
+    "2009": {
+      "istanbul_merkez_mm": 691.9,
+      "omerli_yaklasik_mm": 707.5,
+      "terkos_yaklasik_mm": 846.4
+    },
+    "2010": {
+      "istanbul_merkez_mm": 1040.4,
+      "omerli_yaklasik_mm": 1043.0,
+      "terkos_yaklasik_mm": 952.1
+    },
+    "2011": {
+      "istanbul_merkez_mm": 572.1,
+      "omerli_yaklasik_mm": 582.7,
+      "terkos_yaklasik_mm": 635.3
+    },
+    "2012": {
+      "istanbul_merkez_mm": 582.1,
+      "omerli_yaklasik_mm": 618.0,
+      "terkos_yaklasik_mm": 610.1
+    },
+    "2013": {
+      "istanbul_merkez_mm": 507.2,
+      "omerli_yaklasik_mm": 520.7,
+      "terkos_yaklasik_mm": 486.1
+    },
+    "2014": {
+      "istanbul_merkez_mm": 733.6,
+      "omerli_yaklasik_mm": 699.0,
+      "terkos_yaklasik_mm": 865.1
+    },
+    "2015": {
+      "istanbul_merkez_mm": 696.4,
+      "omerli_yaklasik_mm": 717.7,
+      "terkos_yaklasik_mm": 668.4
+    },
+    "2016": {
+      "istanbul_merkez_mm": 738.3,
+      "omerli_yaklasik_mm": 761.5,
+      "terkos_yaklasik_mm": 684.6
+    },
+    "2017": {
+      "istanbul_merkez_mm": 747.9,
+      "omerli_yaklasik_mm": 828.2,
+      "terkos_yaklasik_mm": 940.7
+    },
+    "2018": {
+      "istanbul_merkez_mm": 867.2,
+      "omerli_yaklasik_mm": 1026.3,
+      "terkos_yaklasik_mm": 1002.8
+    },
+    "2019": {
+      "istanbul_merkez_mm": 648.4,
+      "omerli_yaklasik_mm": 809.5,
+      "terkos_yaklasik_mm": 769.9
+    },
+    "2020": {
+      "istanbul_merkez_mm": 680.5,
+      "omerli_yaklasik_mm": 858.0,
+      "terkos_yaklasik_mm": 770.8
+    },
+    "2021": {
+      "istanbul_merkez_mm": 846.9,
+      "omerli_yaklasik_mm": 1050.2,
+      "terkos_yaklasik_mm": 845.5
+    },
+    "2022": {
+      "istanbul_merkez_mm": 663.6,
+      "omerli_yaklasik_mm": 840.7,
+      "terkos_yaklasik_mm": 776.1
+    },
+    "2023": {
+      "istanbul_merkez_mm": 888.7,
+      "omerli_yaklasik_mm": 1127.0,
+      "terkos_yaklasik_mm": 848.5
+    },
+    "2024": {
+      "istanbul_merkez_mm": 749.9,
+      "omerli_yaklasik_mm": 864.3,
+      "terkos_yaklasik_mm": 814.9
+    }
+  },
+  "aylik_korelasyon": {
+    "Alibey": {
+      "istanbul_merkez_mm": 0.756,
+      "omerli_yaklasik_mm": 0.714,
+      "terkos_yaklasik_mm": 0.694
+    },
+    "Buyukcekmece": {
+      "istanbul_merkez_mm": 0.831,
+      "omerli_yaklasik_mm": 0.79,
+      "terkos_yaklasik_mm": 0.783
+    },
+    "Darlik": {
+      "istanbul_merkez_mm": 0.81,
+      "omerli_yaklasik_mm": 0.791,
+      "terkos_yaklasik_mm": 0.723
+    },
+    "Elmali": {
+      "istanbul_merkez_mm": 0.804,
+      "omerli_yaklasik_mm": 0.774,
+      "terkos_yaklasik_mm": 0.685
+    },
+    "Istrancalar": {
+      "istanbul_merkez_mm": 0.621,
+      "omerli_yaklasik_mm": 0.525,
+      "terkos_yaklasik_mm": 0.779
+    },
+    "Kazandere": {
+      "istanbul_merkez_mm": 0.624,
+      "omerli_yaklasik_mm": 0.519,
+      "terkos_yaklasik_mm": 0.749
+    },
+    "Omerli": {
+      "istanbul_merkez_mm": 0.82,
+      "omerli_yaklasik_mm": 0.815,
+      "terkos_yaklasik_mm": 0.732
+    },
+    "Pabucdere": {
+      "istanbul_merkez_mm": 0.615,
+      "omerli_yaklasik_mm": 0.512,
+      "terkos_yaklasik_mm": 0.753
+    },
+    "Sazlidere": {
+      "istanbul_merkez_mm": 0.757,
+      "omerli_yaklasik_mm": 0.704,
+      "terkos_yaklasik_mm": 0.695
+    },
+    "Terkos": {
+      "istanbul_merkez_mm": 0.773,
+      "omerli_yaklasik_mm": 0.69,
+      "terkos_yaklasik_mm": 0.835
+    }
+  },
+  "asiri": [
+    {
+      "tarih": "2011-10-10 00:00:00",
+      "baraj": "Istrancalar",
+      "mm": 172.0,
+      "diger_barajlar_max": 171.08,
+      "openmeteo_pm1gun_max": 73.8
+    },
+    {
+      "tarih": "2011-10-10 00:00:00",
+      "baraj": "Kazandere",
+      "mm": 170.2,
+      "diger_barajlar_max": 172.0,
+      "openmeteo_pm1gun_max": 73.8
+    },
+    {
+      "tarih": "2011-10-10 00:00:00",
+      "baraj": "Pabucdere",
+      "mm": 171.08,
+      "diger_barajlar_max": 172.0,
+      "openmeteo_pm1gun_max": 73.8
+    },
+    {
+      "tarih": "2011-10-10 00:00:00",
+      "baraj": "Terkos",
+      "mm": 131.28,
+      "diger_barajlar_max": 172.0,
+      "openmeteo_pm1gun_max": 73.8
+    },
+    {
+      "tarih": "2012-10-21 00:00:00",
+      "baraj": "Kazandere",
+      "mm": 113.77,
+      "diger_barajlar_max": 91.7,
+      "openmeteo_pm1gun_max": 37.6
+    },
+    {
+      "tarih": "2012-12-18 00:00:00",
+      "baraj": "Kazandere",
+      "mm": 108.0,
+      "diger_barajlar_max": 57.6,
+      "openmeteo_pm1gun_max": 20.1
+    },
+    {
+      "tarih": "2013-11-27 00:00:00",
+      "baraj": "Kazandere",
+      "mm": 107.0,
+      "diger_barajlar_max": 110.63,
+      "openmeteo_pm1gun_max": 15.1
+    },
+    {
+      "tarih": "2013-11-27 00:00:00",
+      "baraj": "Pabucdere",
+      "mm": 110.63,
+      "diger_barajlar_max": 107.0,
+      "openmeteo_pm1gun_max": 15.1
+    },
+    {
+      "tarih": "2014-10-24 00:00:00",
+      "baraj": "Kazandere",
+      "mm": 107.65,
+      "diger_barajlar_max": 94.2,
+      "openmeteo_pm1gun_max": 14.2
+    },
+    {
+      "tarih": "2014-10-26 00:00:00",
+      "baraj": "Terkos",
+      "mm": 102.67,
+      "diger_barajlar_max": 89.0,
+      "openmeteo_pm1gun_max": 25.1
+    },
+    {
+      "tarih": "2015-06-18 00:00:00",
+      "baraj": "Istrancalar",
+      "mm": 103.86,
+      "diger_barajlar_max": 121.08,
+      "openmeteo_pm1gun_max": 6.6
+    },
+    {
+      "tarih": "2015-06-18 00:00:00",
+      "baraj": "Kazandere",
+      "mm": 121.08,
+      "diger_barajlar_max": 103.86,
+      "openmeteo_pm1gun_max": 6.6
+    },
+    {
+      "tarih": "2015-09-28 00:00:00",
+      "baraj": "Kazandere",
+      "mm": 118.05,
+      "diger_barajlar_max": 105.0,
+      "openmeteo_pm1gun_max": 38.9
+    },
+    {
+      "tarih": "2015-09-28 00:00:00",
+      "baraj": "Pabucdere",
+      "mm": 105.0,
+      "diger_barajlar_max": 118.05,
+      "openmeteo_pm1gun_max": 38.9
+    },
+    {
+      "tarih": "2020-01-06 00:00:00",
+      "baraj": "Omerli",
+      "mm": 123.53,
+      "diger_barajlar_max": 82.69,
+      "openmeteo_pm1gun_max": 36.9
+    },
+    {
+      "tarih": "2020-06-23 00:00:00",
+      "baraj": "Sazlidere",
+      "mm": 100.58,
+      "diger_barajlar_max": 60.65,
+      "openmeteo_pm1gun_max": 18.3
+    },
+    {
+      "tarih": "2022-07-09 00:00:00",
+      "baraj": "Sazlidere",
+      "mm": 178.25,
+      "diger_barajlar_max": 95.59,
+      "openmeteo_pm1gun_max": 31.9
+    },
+    {
+      "tarih": "2023-09-05 00:00:00",
+      "baraj": "Sazlidere",
+      "mm": 118.27,
+      "diger_barajlar_max": 75.13,
+      "openmeteo_pm1gun_max": 7.8
+    },
+    {
+      "tarih": "2023-11-29 00:00:00",
+      "baraj": "Alibey",
+      "mm": 119.0,
+      "diger_barajlar_max": 95.47,
+      "openmeteo_pm1gun_max": 33.5
+    }
+  ],
+  "tuketim_yillik_ort": {
+    "2011": 2257555.0,
+    "2012": 2385203.0,
+    "2013": 2491805.0,
+    "2014": 2532916.0,
+    "2015": 2644261.0,
+    "2016": 2728393.0,
+    "2017": 2796382.0,
+    "2018": 2851960.0,
+    "2019": 2906910.0,
+    "2020": 2932891.0,
+    "2021": 2942439.0,
+    "2022": 3023759.0,
+    "2023": 3060477.0,
+    "2024": 2952228.0
+  },
+  "tuketim_kopya": [
+    "2011-01-04",
+    "2011-01-05",
+    "2011-01-06",
+    "2011-01-07"
+  ],
+  "tuketim_aykiri": {
+    "2011-08-31": -0.152,
+    "2012-12-20": -0.151,
+    "2015-03-31": -0.211,
+    "2016-07-05": -0.164,
+    "2016-07-06": -0.188,
+    "2016-07-07": -0.159,
+    "2016-09-13": -0.161,
+    "2016-12-29": -0.151,
+    "2019-06-04": -0.156,
+    "2022-05-03": -0.16,
+    "2023-06-29": -0.186
+  },
+  "tam_yillar": [
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+  ]
+}

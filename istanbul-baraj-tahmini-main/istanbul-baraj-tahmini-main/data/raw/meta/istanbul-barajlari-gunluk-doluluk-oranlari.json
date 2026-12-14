@@ -1,0 +1,228 @@
+{
+  "package": {
+    "author": "İSKİ",
+    "author_email": "",
+    "creator_user_id": "3d1172b5-a155-4032-91e5-254eac873088",
+    "id": "86658ecd-f3f7-4ca4-a313-ae6204f21959",
+    "isopen": false,
+    "license_id": "ibb-license",
+    "license_title": "Istanbul Metropolitan Municipality Open Data License",
+    "license_url": "https://data.ibb.gov.tr/license",
+    "maintainer": "İSKİ",
+    "maintainer_email": "",
+    "metadata_created": "2021-06-14T10:30:44.862242",
+    "metadata_modified": "2024-03-01T08:25:26.538512",
+    "name": "istanbul-barajlari-gunluk-doluluk-oranlari",
+    "notes": "İstanbul'da yer alan 10 adet barajın günlük baraj doluluk oranlarını gösteren veri setidir.",
+    "num_resources": 1,
+    "num_tags": 6,
+    "organization": {
+      "id": "fd2ef159-150c-4367-8fe3-8f91f1776b6c",
+      "name": "i-s-k-i",
+      "title": "İSKİ",
+      "type": "organization",
+      "description": "Established in 1981 with the İSKİ Law No. 2560, İSKİ is an independent budget institution affiliated to the Istanbul Metropolitan Municipality. The main duties of İSKİ, which is an organization affiliated to the Istanbul Metropolitan Municipality, with an independent budget and a public legal entity, according to the founding law are: To make or have the studies and projects of all kinds of facilities made, to establish or have the facilities established according to these projects, to take over and operate the established ones, to make maintenance and repairs. To prepare or have prepared the studies and projects of all kinds of facilities necessary for the collection of used water and rain water, their removal from the settlement areas and their harmless delivery to the discharge site or the utilization of these waters. To prevent the pollution of the sea, lake, river shores and underground waters of the water resources in the region with used water and industrial wastes, to prevent the activities that will lead to the loss or decrease of water in these resources, to take all kinds of technical, administrative and legal measures in these matters. To carry out the duties given to the municipalities within the service area regarding water and sewerage services and to use all kinds of authority in these matters. Purchasing and renting all kinds of movable and immovable properties, selling tools and equipment that have no economic value, establishing and operating facilities related to the services of İSKİ directly or in partnership with public and private institutions. To participate in facilities established or being established for this purpose. It is to expropriate all kinds of immovable property or to fulfill the right to use it, if the studies related to the purpose of establishment necessitate it. For more information: http://www.iski.istanbul/web",
+      "image_url": "2020-01-10-092245.387497iski.png",
+      "created": "2020-01-10T10:41:33.068661",
+      "is_organization": true,
+      "approval_status": "approved",
+      "state": "active"
+    },
+    "owner_org": "fd2ef159-150c-4367-8fe3-8f91f1776b6c",
+    "private": false,
+    "state": "active",
+    "title": "İstanbul Barajları Günlük Doluluk Oranları",
+    "type": "dataset",
+    "url": "",
+    "version": "",
+    "groups": [
+      {
+        "description": "15 milyonu aşan nüfusu ile günlük ortalama 2,5 milyon m³’ten fazla su tüketiminin gerçekleştiği İstanbul’da bütünleşik su yönetimi sağlanmaktadır. Şehir altyapısının planlaması açısından; yağmur suyundan daha fazla istifade ederek, kayıp kaçak kullanımını azaltma konularında üretilecek akıllı şehir uygulamaları iyi birer kazanım olacaktır. Çevresel izleme ve kontrol ile ilgili mevzuatların yapılandırılması ve akıllı sistemlerin kullanılması ile kaynak verimliliği sağlanabilecektir. Kişi başına düşen yeşil alan miktarının artırılma çalışmalarıyla birlikte şehrin; nesilleri küresel ölçekte yok olma tehlikesi yaşayan bitkilerin korunmasına yönelik gelişim alanı bulunmaktadır. İstanbul Evsel Atık Yakma ve Enerji Üretim Tesisi inşa çalışmaları devam etmektedir. Artan trafik yoğunluğu ve kentsel dönüşüm çalışmaları kaynaklı hava kalitesi izleme süreçlerinin geliştirilmeye ihtiyacı olduğu gözlenmiştir.",
+        "display_name": "Çevre",
+        "id": "82374c2d-1406-422f-bef4-999df068fb04",
+        "image_display_url": "",
+        "name": "cevre-hizmetleri",
+        "title": "Çevre"
+      }
+    ],
+    "resources": [
+      {
+        "cache_last_updated": null,
+        "cache_url": null,
+        "created": "2021-06-14T10:35:14.679375",
+        "datastore_active": true,
+        "datastore_contains_all_records_of_source_file": true,
+        "datastore_load_complete": true,
+        "description": "",
+        "format": "XLSX",
+        "hash": "",
+        "id": "af0b3902-cfd9-4096-85f7-e2c3017e4f21",
+        "last_modified": "2024-03-01T08:25:26.511282",
+        "metadata_modified": "2021-06-14T10:35:14.679375",
+        "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+        "mimetype_inner": null,
+        "name": "İstanbul Barajları Günlük Doluluk Oranları",
+        "package_id": "86658ecd-f3f7-4ca4-a313-ae6204f21959",
+        "position": 0,
+        "resource_id": "af0b3902-cfd9-4096-85f7-e2c3017e4f21",
+        "resource_type": null,
+        "size": 871515,
+        "state": "active",
+        "url": "https://data.ibb.gov.tr/dataset/86658ecd-f3f7-4ca4-a313-ae6204f21959/resource/af0b3902-cfd9-4096-85f7-e2c3017e4f21/download/istanbul-dams-daily-occupancy-rates.xlsx",
+        "url_type": "upload"
+      }
+    ],
+    "tags": [
+      {
+        "display_name": "baraj",
+        "id": "5949f0e1-8cac-44f0-a2db-ce4262b46ceb",
+        "name": "baraj",
+        "state": "active",
+        "vocabulary_id": null
+      },
+      {
+        "display_name": "doluluk",
+        "id": "4b9a77f1-3a6a-4e3f-af2c-8bb131b24592",
+        "name": "doluluk",
+        "state": "active",
+        "vocabulary_id": null
+      },
+      {
+        "display_name": "istanbul",
+        "id": "f7f1c61a-870c-4145-af64-c75d89495962",
+        "name": "istanbul",
+        "state": "active",
+        "vocabulary_id": null
+      },
+      {
+        "display_name": "oran",
+        "id": "3688f690-7d4d-4b88-b831-d9b4ef3d13ba",
+        "name": "oran",
+        "state": "active",
+        "vocabulary_id": null
+      },
+      {
+        "display_name": "çevre",
+        "id": "726efbea-84ee-4458-97d1-ce840abba89d",
+        "name": "çevre",
+        "state": "active",
+        "vocabulary_id": null
+      },
+      {
+        "display_name": "İSKİ",
+        "id": "06bdec69-38a5-4674-88ea-ba19aa586650",
+        "name": "İSKİ",
+        "state": "active",
+        "vocabulary_id": null
+      }
+    ],
+    "extras": [],
+    "relationships_as_subject": [],
+    "relationships_as_object": []
+  },
+  "datastore_fields": [
+    {
+      "id": "_id",
+      "type": "int"
+    },
+    {
+      "id": "Tarih",
+      "type": "timestamp",
+      "info": {
+        "notes": "TR: Ölçümün yapıldığı tarih bilgisini içerir.\r\nEN: It contains the date of measurement.\r\n",
+        "type_override": "date",
+        "label": "Tarih / Date"
+      }
+    },
+    {
+      "id": "Omerli",
+      "type": "text",
+      "info": {
+        "type_override": "text",
+        "notes": "TR: 01.01.2011- 22.02.2021 tarihleri arasındaki Ömerli Barajı kapasitesinin günlük doluluk oran bilgisini içerir(%).\r\nEN: It contains the daily occupancy rate information of Ömerli Dam capacity between 01.01.2011 - 22.02.2021 (%).",
+        "label": "Ömerli Barajı Günlük Doluluk Oranı (%) / Ömerli Dam Daily Occupancy Rate (%)"
+      }
+    },
+    {
+      "id": "Darlik",
+      "type": "text",
+      "info": {
+        "type_override": "text",
+        "notes": "TR: 01.01.2011- 22.02.2021 tarihleri arasındaki Darlık Barajı kapasitesinin günlük doluluk oran bilgisini içerir(%).\r\nEN: It contains the daily occupancy rate information of Darlık Dam capacity between 01.01.2011 - 22.02.2021 (%).",
+        "label": "Darlık Barajı Günlük Doluluk Oranı (%) / Darlık Dam Daily Occupancy Rate (%)"
+      }
+    },
+    {
+      "id": "Elmali",
+      "type": "text",
+      "info": {
+        "type_override": "text",
+        "notes": "TR: 01.01.2011- 22.02.2021 tarihleri arasındaki Elmalı Barajı kapasitesinin günlük doluluk oran bilgisini içerir(%).\r\nEN: It contains the daily occupancy rate information of Elmalı Dam capacity between 01.01.2011 - 22.02.2021 (%).",
+        "label": "Elmalı Barajı Günlük Doluluk Oranı (%) / Elmalı Dam Daily Occupancy Rate (%)"
+      }
+    },
+    {
+      "id": "Terkos",
+      "type": "text",
+      "info": {
+        "type_override": "text",
+        "notes": "TR: 01.01.2011- 22.02.2021 tarihleri arasındaki Terkos Barajı kapasitesinin günlük doluluk oran bilgisini içerir(%).\r\nEN: It contains the daily occupancy rate information of Terkos Dam capacity between 01.01.2011 - 22.02.2021 (%).",
+        "label": "Terkos Barajı Günlük Doluluk Oranı (%) / Terkos Dam Daily Occupancy Rate (%)"
+      }
+    },
+    {
+      "id": "Alibey",
+      "type": "text",
+      "info": {
+        "type_override": "text",
+        "notes": "TR: 01.01.2011- 22.02.2021 tarihleri arasındaki Alibey Barajı kapasitesinin günlük doluluk oran bilgisini içerir(%).\r\nEN: It contains the daily occupancy rate information of Alibey Dam capacity between 01.01.2011 - 22.02.2021 (%).",
+        "label": "Alibey Barajı Günlük Doluluk Oranı (%) / Alibey Dam Daily Occupancy Rate (%)"
+      }
+    },
+    {
+      "id": "Buyukcekmece",
+      "type": "text",
+      "info": {
+        "type_override": "text",
+        "notes": "TR: 01.01.2011- 22.02.2021 tarihleri arasındaki Büyükçekmece Barajı kapasitesinin günlük doluluk oran bilgisini içerir(%).\r\nEN: It contains the daily occupancy rate information of Büyükçekmece Dam capacity between 01.01.2011 - 22.02.2021 (%).",
+        "label": "Büyükçekmece Barajı Günlük Doluluk Oranı (%) / Büyükçekmece Dam Daily Occupancy Rate (%)"
+      }
+    },
+    {
+      "id": "Sazlidere",
+      "type": "text",
+      "info": {
+        "notes": "TR: 01.01.2011- 22.02.2021 tarihleri arasındaki Sazlıdere Barajı kapasitesinin günlük doluluk oran bilgisini içerir(%).\r\nEN: It contains the daily occupancy rate information of Sazlıdere Dam capacity between 01.01.2011 - 22.02.2021 (%).",
+        "type_override": "text",
+        "label": "Sazlıdere Barajı Günlük Doluluk Oranı (%) / Sazlıdere Dam Daily Occupancy Rate (%)"
+      }
+    },
+    {
+      "id": "Kazandere",
+      "type": "text",
+      "info": {
+        "notes": "TR: 01.01.2011- 22.02.2021 tarihleri arasındaki Kazandere Barajı kapasitesinin günlük doluluk oran bilgisini içerir(%).\r\nEN: It contains the daily occupancy rate information of Kazandere Dam capacity between 01.01.2011 - 22.02.2021 (%).",
+        "type_override": "text",
+        "label": "Kazandere Barajı Günlük Doluluk Oranı (%) / Kazandere Dam Daily Occupancy Rate (%)"
+      }
+    },
+    {
+      "id": "Pabucdere",
+      "type": "text",
+      "info": {
+        "type_override": "text",
+        "notes": "TR: 01.01.2011- 22.02.2021 tarihleri arasındaki Pabuçdere Barajı kapasitesinin günlük doluluk oran bilgisini içerir(%).\r\nEN: It contains the daily occupancy rate information of Pabuçdere Dam capacity between 01.01.2011 - 22.02.2021 (%).",
+        "label": "Pabuçdere Barajı Günlük Doluluk Oranı (%) / Pabuçdere Dam Daily Occupancy Rate (%)"
+      }
+    },
+    {
+      "id": "Istrancalar",
+      "type": "text",
+      "info": {
+        "notes": "TR: 01.01.2011- 22.02.2021 tarihleri arasındaki Istrancalar Barajı kapasitesinin günlük doluluk oran bilgisini içerir(%).\r\nEN: It contains the daily occupancy rate information of Istrancalar Dam capacity between 01.01.2011 - 22.02.2021 (%).",
+        "type_override": "text",
+        "label": "Istırancalar Barajı Günlük Doluluk Oranı (%) / Istrancalar Dam Daily Occupancy Rate (%)"
+      }
+    }
+  ]
+}

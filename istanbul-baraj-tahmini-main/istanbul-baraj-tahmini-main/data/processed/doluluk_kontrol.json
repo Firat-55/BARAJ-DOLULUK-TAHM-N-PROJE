@@ -1,0 +1,890 @@
+{
+  "kontroller": [
+    {
+      "bolum": "Doluluk",
+      "kontrol": "İBB dosyasında ölçek tutarlılığı",
+      "durum": "Uyarı",
+      "aciklama": "01.04.2023-08.08.2023 (130 gün) arası değerler oran değil yüzde olarak girilmiş. Bellekte /100 ile düzeltildi."
+    },
+    {
+      "bolum": "Doluluk",
+      "kontrol": "İBB orijinali ile AllDams kopyası",
+      "durum": "Tamam",
+      "aciklama": "8520 ortak gün. Ham halde 1300 hücre farklı (hepsi yüzde bloğu, AllDams'te /100 yapılmış); ölçek düzeltmesinden sonra farklı hücre 0, en büyük fark 2.4e-15."
+    },
+    {
+      "bolum": "Doluluk",
+      "kontrol": "Tarih aralığı ve gün sürekliliği",
+      "durum": "Tamam",
+      "aciklama": "8520 satır, 23.10.2000 - 19.02.2024; eksik gün 0, tekrarlanan gün 0. İBB dosyasında 130 tarih metin biçimindeydi (1.4.2023 - 8.8.2023), g.a.yyyy olarak çözüldü (yüzde bloğu ile aynı satırlar)."
+    },
+    {
+      "bolum": "Doluluk",
+      "kontrol": "Değer aralığı (0-1 oran)",
+      "durum": "Tamam",
+      "aciklama": "Ölçek düzeltmesinden sonra değerler 0.000 - 1.000; eksik değer 0. 1049 hücre 1,0000000000000024 gibi kayan nokta artığı (tam dolu), gerçek aşım yok."
+    },
+    {
+      "bolum": "Doluluk",
+      "kontrol": "Sıfır değerler",
+      "durum": "Uyarı",
+      "aciklama": "Alibey: 210 gün, 4 dönem, yıllar [2000, 2005, 2007, 2008]; Pabuçdere: 1 gün, 1 dönem, yıllar [2013]."
+    },
+    {
+      "bolum": "Doluluk",
+      "kontrol": "Büyük günlük sıçramalar (|değişim| > 0.05)",
+      "durum": "Uyarı",
+      "aciklama": "Istrancalar 451, Kazandere 112, Elmalı 106, Pabuçdere 74, Terkos 44, Alibey 44, Büyükçekmece 36, Darlık 25, Ömerli 18, Sazlıdere 17 gün."
+    },
+    {
+      "bolum": "Doluluk",
+      "kontrol": "Tüm satır giriş hatası",
+      "durum": "Uyarı",
+      "aciklama": "25.12.2007: 9 baraj birlikte sıçrıyor, satır 25.12.2015 günüyle neredeyse aynı (max fark 0.0007). Yanlış yıla ait veri girilmiş görünüyor."
+    },
+    {
+      "bolum": "Doluluk",
+      "kontrol": "Tek günlük sapmalar (tek baraj)",
+      "durum": "Uyarı",
+      "aciklama": "Istrancalar 18, Elmalı 4, Kazandere 4, Pabuçdere 3 gün. Istrancalar ve küçük barajlarda çoğu ölçüm gürültüsü olabilir."
+    },
+    {
+      "bolum": "Doluluk",
+      "kontrol": "Uzun sabit seriler (>= 30 gün aynı değer, tam dolu hariç)",
+      "durum": "Uyarı",
+      "aciklama": "Elmalı: 3 seri, en uzun 301 gün; Istrancalar: 6 seri, en uzun 240 gün; Pabuçdere: 2 seri, en uzun 155 gün; Kazandere: 1 seri, en uzun 137 gün."
+    },
+    {
+      "bolum": "Doluluk",
+      "kontrol": "Tam dolu dönemler (savak)",
+      "durum": "Tamam",
+      "aciklama": "Alibey: 3 dönem, toplam 112 gün; Darlık: 8 dönem, toplam 380 gün; Elmalı: 3 dönem, toplam 119 gün; Istrancalar: 10 dönem, toplam 934 gün; Kazandere: 13 dönem, toplam 1627 gün; Ömerli: 3 dönem, toplam 131 gün; Pabuçdere: 6 dönem, toplam 680 gün; Sazlıdere: 6 dönem, toplam 397 gün; Terkos: 6 dönem, toplam 237 gün. Değer 1.0'da sabit; fiziksel olarak mantıklı, hata sayılmadı."
+    },
+    {
+      "bolum": "Doluluk",
+      "kontrol": "Kapasite ağırlıklı toplam vs İSKİ 15 Nisan",
+      "durum": "Tamam",
+      "aciklama": "9 yılın (2014-2022) hepsinde fark en fazla 0.01 puan."
+    },
+    {
+      "bolum": "Doluluk",
+      "kontrol": "Kapasite ağırlıklı toplam vs İBB genel doluluk serisi",
+      "durum": "Tamam",
+      "aciklama": "5937 ortak gün (2005-2021); ortalama mutlak fark 0.011 puan, %99'u 0.063 puan altında. En büyük fark 33.91 puan (25.12.2007, tüm satır hatası olan gün; İBB genel seride bu hata yok)."
+    },
+    {
+      "bolum": "Doluluk",
+      "kontrol": "İBB genel doluluk serisinin kendi tutarlılığı",
+      "durum": "Uyarı",
+      "aciklama": "01.01.2005 - 07.04.2021, 5941 satır, eksik gün 2. Tekrarlanan tarihler: 19.04.2020 [80.79, 70.03]; 07.01.2021 [19.35, 19.35] (19.04.2020 için baraj bazlı hesap 70.03 veriyor)."
+    }
+  ],
+  "bulgular": [
+    {
+      "bulgu": "AllDams: 8.520 satır, Ekim 2000 sonu - Şubat 2024 ortası, gün atlaması yok",
+      "beklenen": "8.520 satır, gün atlaması yok",
+      "bulunan": "8520 satır, 23.10.2000 - 19.02.2024, eksik gün 0",
+      "sonuc": "Teyit"
+    },
+    {
+      "bulgu": "Değerler 0-1 arası oran, 10 baraj",
+      "beklenen": "0-1, 10 baraj",
+      "bulunan": "İBB ham dosyada 130 gün yüzde (max 79.53); AllDams'te 0.000 - 1.000, 10 baraj",
+      "sonuc": "Kısmen"
+    },
+    {
+      "bulgu": "Alibey'de birçok yıla dağılmış 0 değerleri",
+      "beklenen": "birden çok yılda 0",
+      "bulunan": "210 gün, 4 ayrı dönem, yıllar [2000, 2005, 2007, 2008]",
+      "sonuc": "Teyit"
+    },
+    {
+      "bulgu": "Istrancalar: günlük değişimi %5'i aşan 451 gün",
+      "beklenen": "451 gün",
+      "bulunan": "|günlük fark| > 0,05 (5 yüzde puan): düzeltilmiş İBB 451 gün, AllDams 451 gün. Göreli %5 tanımıyla sayı çok daha yüksek; bulgu mutlak 5 puan tanımıyla tutuyor.",
+      "sonuc": "Teyit"
+    },
+    {
+      "bulgu": "Kazandere: Aralık 2007'de tek günlük giriş hatası",
+      "beklenen": "Aralık 2007, 1 gün, Kazandere",
+      "bulunan": "25.12.2007: Kazandere 0,015 -> 0.881 -> 0,016. Ama hata sadece Kazandere'de değil, 9 baraj aynı gün sıçrıyor; satır 25.12.2015 verisinin kopyası gibi.",
+      "sonuc": "Kısmen"
+    },
+    {
+      "bulgu": "Elmalı: 2017'de 301 gün aynı kalan şüpheli değer",
+      "beklenen": "2017, 301 gün",
+      "bulunan": "04.01.2017 - 31.10.2017, 301 gün, değer 0.0052",
+      "sonuc": "Teyit"
+    },
+    {
+      "bulgu": "Kapasite ağırlıklı toplam İSKİ 15 Nisan rakamlarıyla 0,01 puan içinde",
+      "beklenen": "<= 0,01 puan",
+      "bulunan": "en büyük fark 0.01 puan",
+      "sonuc": "Teyit"
+    }
+  ],
+  "kaynak_karsilastirma": {
+    "ortak_gun": 8520,
+    "ham_farkli_hucre": 1300,
+    "duzeltilmis_farkli_hucre": 0,
+    "duzeltilmis_max_fark": 2.4424906541753444e-15,
+    "sadece_ibb": 0,
+    "sadece_alldams": 0,
+    "yuzde_blok": [
+      {
+        "baslangic": "2023-04-01 00:00:00",
+        "bitis": "2023-08-08 00:00:00",
+        "gun": "130"
+      }
+    ]
+  },
+  "aralik": "23.10.2000 - 19.02.2024",
+  "iski_tablo": [
+    {
+      "yil": 2014,
+      "iski_yuzde": 32.95,
+      "hesaplanan_yuzde": 32.94,
+      "fark_puan": -0.01,
+      "ibb_genel_yuzde": 32.95
+    },
+    {
+      "yil": 2015,
+      "iski_yuzde": 97.32,
+      "hesaplanan_yuzde": 97.32,
+      "fark_puan": 0.0,
+      "ibb_genel_yuzde": 97.32
+    },
+    {
+      "yil": 2016,
+      "iski_yuzde": 86.69,
+      "hesaplanan_yuzde": 86.7,
+      "fark_puan": 0.01,
+      "ibb_genel_yuzde": 86.69
+    },
+    {
+      "yil": 2017,
+      "iski_yuzde": 87.38,
+      "hesaplanan_yuzde": 87.38,
+      "fark_puan": 0.0,
+      "ibb_genel_yuzde": 87.38
+    },
+    {
+      "yil": 2018,
+      "iski_yuzde": 91.21,
+      "hesaplanan_yuzde": 91.21,
+      "fark_puan": 0.0,
+      "ibb_genel_yuzde": 91.18
+    },
+    {
+      "yil": 2019,
+      "iski_yuzde": 92.93,
+      "hesaplanan_yuzde": 92.93,
+      "fark_puan": 0.0,
+      "ibb_genel_yuzde": 92.93
+    },
+    {
+      "yil": 2020,
+      "iski_yuzde": 70.07,
+      "hesaplanan_yuzde": 70.07,
+      "fark_puan": 0.0,
+      "ibb_genel_yuzde": 70.07
+    },
+    {
+      "yil": 2021,
+      "iski_yuzde": 80.48,
+      "hesaplanan_yuzde": 80.48,
+      "fark_puan": 0.0,
+      "ibb_genel_yuzde": NaN
+    },
+    {
+      "yil": 2022,
+      "iski_yuzde": 87.91,
+      "hesaplanan_yuzde": 87.91,
+      "fark_puan": 0.0,
+      "ibb_genel_yuzde": NaN
+    }
+  ],
+  "genel_karsilastirma": {
+    "ortak_gun": 5937,
+    "ort_mutlak_fark": 0.01133224131272542,
+    "p99": 0.06283066442435274,
+    "max": 33.911830825474794,
+    "max_tarih": "2007-12-25 00:00:00",
+    "tekrarlar": [
+      {
+        "tarih": "2020-04-19 00:00:00",
+        "degerler": [
+          80.79,
+          70.03
+        ]
+      },
+      {
+        "tarih": "2021-01-07 00:00:00",
+        "degerler": [
+          19.35,
+          19.35
+        ]
+      }
+    ],
+    "eksik_gun": [
+      "2020-06-05",
+      "2020-07-31"
+    ],
+    "en_buyuk_5": {
+      "2009-03-18": 0.405,
+      "2009-03-15": 0.454,
+      "2009-03-16": 0.507,
+      "2020-01-07": 2.744,
+      "2007-12-25": 33.912
+    }
+  },
+  "sifirlar": {
+    "Alibey": {
+      "gun": 210,
+      "yillar": [
+        2000,
+        2005,
+        2007,
+        2008
+      ],
+      "kosu_sayisi": 4,
+      "kosular": [
+        {
+          "baslangic": "2000-10-23 00:00:00",
+          "bitis": "2000-11-08 00:00:00",
+          "gun": "17"
+        },
+        {
+          "baslangic": "2005-10-07 00:00:00",
+          "bitis": "2005-11-07 00:00:00",
+          "gun": "32"
+        },
+        {
+          "baslangic": "2007-08-26 00:00:00",
+          "bitis": "2007-10-21 00:00:00",
+          "gun": "57"
+        },
+        {
+          "baslangic": "2008-07-16 00:00:00",
+          "bitis": "2008-10-27 00:00:00",
+          "gun": "104"
+        }
+      ]
+    },
+    "Pabucdere": {
+      "gun": 1,
+      "yillar": [
+        2013
+      ],
+      "kosu_sayisi": 1,
+      "kosular": [
+        {
+          "baslangic": "2013-12-31 00:00:00",
+          "bitis": "2013-12-31 00:00:00",
+          "gun": "1"
+        }
+      ]
+    }
+  },
+  "sicrama_gun": {
+    "Alibey": 44,
+    "Buyukcekmece": 36,
+    "Darlik": 25,
+    "Elmali": 106,
+    "Istrancalar": 451,
+    "Kazandere": 112,
+    "Omerli": 18,
+    "Pabucdere": 74,
+    "Sazlidere": 17,
+    "Terkos": 44
+  },
+  "satir_hatasi": [
+    {
+      "tarih": "2007-12-25 00:00:00",
+      "etkilenen_baraj": 9,
+      "en_benzer_gun": "2015-12-25 00:00:00",
+      "en_benzer_max_fark": 0.0007
+    }
+  ],
+  "tek_gun": {
+    "Elmali": [
+      {
+        "tarih": "2003-02-03 00:00:00",
+        "deger": 0.8829
+      },
+      {
+        "tarih": "2004-01-30 00:00:00",
+        "deger": 0.9354
+      },
+      {
+        "tarih": "2005-12-19 00:00:00",
+        "deger": 1.0
+      },
+      {
+        "tarih": "2010-02-02 00:00:00",
+        "deger": 0.7946
+      }
+    ],
+    "Istrancalar": [
+      {
+        "tarih": "2001-01-21 00:00:00",
+        "deger": 0.6264
+      },
+      {
+        "tarih": "2001-12-17 00:00:00",
+        "deger": 0.6909
+      },
+      {
+        "tarih": "2004-02-01 00:00:00",
+        "deger": 0.7432
+      },
+      {
+        "tarih": "2004-11-15 00:00:00",
+        "deger": 0.4901
+      },
+      {
+        "tarih": "2005-05-20 00:00:00",
+        "deger": 0.3972
+      },
+      {
+        "tarih": "2005-12-22 00:00:00",
+        "deger": 0.9992
+      },
+      {
+        "tarih": "2006-06-22 00:00:00",
+        "deger": 0.6504
+      },
+      {
+        "tarih": "2007-11-21 00:00:00",
+        "deger": 0.7643
+      },
+      {
+        "tarih": "2007-12-26 00:00:00",
+        "deger": 0.4777
+      },
+      {
+        "tarih": "2012-05-26 00:00:00",
+        "deger": 0.6522
+      },
+      {
+        "tarih": "2012-11-02 00:00:00",
+        "deger": 0.9733
+      },
+      {
+        "tarih": "2017-03-05 00:00:00",
+        "deger": 0.8243
+      },
+      {
+        "tarih": "2018-10-03 00:00:00",
+        "deger": 0.7658
+      },
+      {
+        "tarih": "2018-12-10 00:00:00",
+        "deger": 0.6931
+      },
+      {
+        "tarih": "2020-01-06 00:00:00",
+        "deger": 0.1458
+      },
+      {
+        "tarih": "2020-06-05 00:00:00",
+        "deger": 0.2725
+      },
+      {
+        "tarih": "2022-12-05 00:00:00",
+        "deger": 0.52
+      },
+      {
+        "tarih": "2023-02-23 00:00:00",
+        "deger": 0.4911
+      }
+    ],
+    "Kazandere": [
+      {
+        "tarih": "2009-12-21 00:00:00",
+        "deger": 0.956
+      },
+      {
+        "tarih": "2010-02-15 00:00:00",
+        "deger": 0.9014
+      },
+      {
+        "tarih": "2012-02-08 00:00:00",
+        "deger": 1.0
+      },
+      {
+        "tarih": "2012-11-03 00:00:00",
+        "deger": 0.415
+      }
+    ],
+    "Pabucdere": [
+      {
+        "tarih": "2003-02-06 00:00:00",
+        "deger": 0.8588
+      },
+      {
+        "tarih": "2015-09-25 00:00:00",
+        "deger": 0.7074
+      },
+      {
+        "tarih": "2018-01-22 00:00:00",
+        "deger": 1.0
+      }
+    ]
+  },
+  "sabit_seriler": {
+    "Elmali": [
+      {
+        "baslangic": "2016-07-19 00:00:00",
+        "bitis": "2016-08-28 00:00:00",
+        "gun": 41,
+        "deger": 0.0053
+      },
+      {
+        "baslangic": "2016-08-30 00:00:00",
+        "bitis": "2016-10-02 00:00:00",
+        "gun": 34,
+        "deger": 0.0053
+      },
+      {
+        "baslangic": "2017-01-04 00:00:00",
+        "bitis": "2017-10-31 00:00:00",
+        "gun": 301,
+        "deger": 0.0052
+      }
+    ],
+    "Istrancalar": [
+      {
+        "baslangic": "2001-12-24 00:00:00",
+        "bitis": "2002-04-19 00:00:00",
+        "gun": 117,
+        "deger": 0.9966
+      },
+      {
+        "baslangic": "2002-04-23 00:00:00",
+        "bitis": "2002-05-23 00:00:00",
+        "gun": 31,
+        "deger": 0.9966
+      },
+      {
+        "baslangic": "2002-11-07 00:00:00",
+        "bitis": "2003-01-04 00:00:00",
+        "gun": 59,
+        "deger": 0.9966
+      },
+      {
+        "baslangic": "2003-02-01 00:00:00",
+        "bitis": "2003-04-06 00:00:00",
+        "gun": 65,
+        "deger": 0.9966
+      },
+      {
+        "baslangic": "2003-10-19 00:00:00",
+        "bitis": "2004-01-29 00:00:00",
+        "gun": 103,
+        "deger": 0.9966
+      },
+      {
+        "baslangic": "2004-02-02 00:00:00",
+        "bitis": "2004-09-28 00:00:00",
+        "gun": 240,
+        "deger": 0.9966
+      }
+    ],
+    "Kazandere": [
+      {
+        "baslangic": "2007-07-18 00:00:00",
+        "bitis": "2007-12-01 00:00:00",
+        "gun": 137,
+        "deger": 0.0575
+      }
+    ],
+    "Pabucdere": [
+      {
+        "baslangic": "2000-10-27 00:00:00",
+        "bitis": "2000-12-08 00:00:00",
+        "gun": 43,
+        "deger": 0.0667
+      },
+      {
+        "baslangic": "2007-06-30 00:00:00",
+        "bitis": "2007-12-01 00:00:00",
+        "gun": 155,
+        "deger": 0.0667
+      }
+    ]
+  },
+  "tam_dolu": {
+    "Alibey": [
+      {
+        "baslangic": "2004-03-08 00:00:00",
+        "bitis": "2004-04-08 00:00:00",
+        "gun": 32,
+        "deger": 1.0
+      },
+      {
+        "baslangic": "2006-03-08 00:00:00",
+        "bitis": "2006-04-19 00:00:00",
+        "gun": 43,
+        "deger": 1.0
+      },
+      {
+        "baslangic": "2009-02-22 00:00:00",
+        "bitis": "2009-03-30 00:00:00",
+        "gun": 37,
+        "deger": 1.0
+      }
+    ],
+    "Darlik": [
+      {
+        "baslangic": "2003-03-13 00:00:00",
+        "bitis": "2003-04-30 00:00:00",
+        "gun": 49,
+        "deger": 1.0
+      },
+      {
+        "baslangic": "2004-01-30 00:00:00",
+        "bitis": "2004-03-26 00:00:00",
+        "gun": 57,
+        "deger": 1.0
+      },
+      {
+        "baslangic": "2006-02-12 00:00:00",
+        "bitis": "2006-04-02 00:00:00",
+        "gun": 50,
+        "deger": 1.0
+      },
+      {
+        "baslangic": "2010-01-23 00:00:00",
+        "bitis": "2010-03-26 00:00:00",
+        "gun": 63,
+        "deger": 1.0
+      },
+      {
+        "baslangic": "2015-02-14 00:00:00",
+        "bitis": "2015-04-21 00:00:00",
+        "gun": 67,
+        "deger": 1.0
+      },
+      {
+        "baslangic": "2016-02-09 00:00:00",
+        "bitis": "2016-03-13 00:00:00",
+        "gun": 34,
+        "deger": 1.0
+      },
+      {
+        "baslangic": "2017-02-06 00:00:00",
+        "bitis": "2017-03-07 00:00:00",
+        "gun": 30,
+        "deger": 1.0
+      },
+      {
+        "baslangic": "2020-03-18 00:00:00",
+        "bitis": "2020-04-16 00:00:00",
+        "gun": 30,
+        "deger": 1.0
+      }
+    ],
+    "Elmali": [
+      {
+        "baslangic": "2005-03-05 00:00:00",
+        "bitis": "2005-04-10 00:00:00",
+        "gun": 37,
+        "deger": 1.0
+      },
+      {
+        "baslangic": "2006-03-12 00:00:00",
+        "bitis": "2006-04-20 00:00:00",
+        "gun": 40,
+        "deger": 1.0
+      },
+      {
+        "baslangic": "2010-02-16 00:00:00",
+        "bitis": "2010-03-29 00:00:00",
+        "gun": 42,
+        "deger": 1.0
+      }
+    ],
+    "Istrancalar": [
+      {
+        "baslangic": "2003-04-07 00:00:00",
+        "bitis": "2003-05-09 00:00:00",
+        "gun": 33,
+        "deger": 0.9999
+      },
+      {
+        "baslangic": "2005-12-29 00:00:00",
+        "bitis": "2006-02-10 00:00:00",
+        "gun": 44,
+        "deger": 0.9992
+      },
+      {
+        "baslangic": "2006-03-13 00:00:00",
+        "bitis": "2006-06-07 00:00:00",
+        "gun": 87,
+        "deger": 0.9999
+      },
+      {
+        "baslangic": "2009-02-25 00:00:00",
+        "bitis": "2009-04-18 00:00:00",
+        "gun": 53,
+        "deger": 0.9999
+      },
+      {
+        "baslangic": "2009-09-09 00:00:00",
+        "bitis": "2010-05-11 00:00:00",
+        "gun": 245,
+        "deger": 0.9999
+      },
+      {
+        "baslangic": "2011-01-01 00:00:00",
+        "bitis": "2011-08-01 00:00:00",
+        "gun": 213,
+        "deger": 0.9999
+      },
+      {
+        "baslangic": "2012-02-08 00:00:00",
+        "bitis": "2012-04-03 00:00:00",
+        "gun": 56,
+        "deger": 0.9999
+      },
+      {
+        "baslangic": "2015-02-14 00:00:00",
+        "bitis": "2015-05-06 00:00:00",
+        "gun": 82,
+        "deger": 0.9999
+      },
+      {
+        "baslangic": "2016-02-20 00:00:00",
+        "bitis": "2016-03-28 00:00:00",
+        "gun": 38,
+        "deger": 0.9999
+      },
+      {
+        "baslangic": "2018-02-24 00:00:00",
+        "bitis": "2018-05-17 00:00:00",
+        "gun": 83,
+        "deger": 0.9999
+      }
+    ],
+    "Kazandere": [
+      {
+        "baslangic": "2002-01-03 00:00:00",
+        "bitis": "2002-05-29 00:00:00",
+        "gun": 147,
+        "deger": 1.0
+      },
+      {
+        "baslangic": "2002-12-17 00:00:00",
+        "bitis": "2003-05-24 00:00:00",
+        "gun": 159,
+        "deger": 1.0
+      },
+      {
+        "baslangic": "2003-06-10 00:00:00",
+        "bitis": "2004-02-13 00:00:00",
+        "gun": 249,
+        "deger": 1.0
+      },
+      {
+        "baslangic": "2004-05-06 00:00:00",
+        "bitis": "2004-08-18 00:00:00",
+        "gun": 105,
+        "deger": 1.0
+      },
+      {
+        "baslangic": "2006-03-10 00:00:00",
+        "bitis": "2006-08-10 00:00:00",
+        "gun": 154,
+        "deger": 1.0
+      },
+      {
+        "baslangic": "2009-03-24 00:00:00",
+        "bitis": "2009-05-14 00:00:00",
+        "gun": 52,
+        "deger": 1.0
+      },
+      {
+        "baslangic": "2011-06-21 00:00:00",
+        "bitis": "2011-08-07 00:00:00",
+        "gun": 48,
+        "deger": 1.0
+      },
+      {
+        "baslangic": "2014-12-05 00:00:00",
+        "bitis": "2015-06-03 00:00:00",
+        "gun": 181,
+        "deger": 1.0
+      },
+      {
+        "baslangic": "2016-02-12 00:00:00",
+        "bitis": "2016-04-14 00:00:00",
+        "gun": 63,
+        "deger": 1.0
+      },
+      {
+        "baslangic": "2017-03-02 00:00:00",
+        "bitis": "2017-04-11 00:00:00",
+        "gun": 41,
+        "deger": 1.0
+      },
+      {
+        "baslangic": "2017-11-12 00:00:00",
+        "bitis": "2018-06-08 00:00:00",
+        "gun": 209,
+        "deger": 1.0
+      },
+      {
+        "baslangic": "2019-01-06 00:00:00",
+        "bitis": "2019-04-28 00:00:00",
+        "gun": 113,
+        "deger": 1.0
+      },
+      {
+        "baslangic": "2022-02-24 00:00:00",
+        "bitis": "2022-06-09 00:00:00",
+        "gun": 106,
+        "deger": 1.0
+      }
+    ],
+    "Omerli": [
+      {
+        "baslangic": "2004-01-29 00:00:00",
+        "bitis": "2004-03-21 00:00:00",
+        "gun": 53,
+        "deger": 1.0
+      },
+      {
+        "baslangic": "2006-02-11 00:00:00",
+        "bitis": "2006-03-26 00:00:00",
+        "gun": 44,
+        "deger": 1.0
+      },
+      {
+        "baslangic": "2010-01-26 00:00:00",
+        "bitis": "2010-02-28 00:00:00",
+        "gun": 34,
+        "deger": 1.0
+      }
+    ],
+    "Pabucdere": [
+      {
+        "baslangic": "2003-04-12 00:00:00",
+        "bitis": "2004-01-23 00:00:00",
+        "gun": 287,
+        "deger": 1.0
+      },
+      {
+        "baslangic": "2004-05-06 00:00:00",
+        "bitis": "2004-08-18 00:00:00",
+        "gun": 105,
+        "deger": 1.0
+      },
+      {
+        "baslangic": "2006-03-10 00:00:00",
+        "bitis": "2006-08-10 00:00:00",
+        "gun": 154,
+        "deger": 1.0
+      },
+      {
+        "baslangic": "2009-03-24 00:00:00",
+        "bitis": "2009-05-14 00:00:00",
+        "gun": 52,
+        "deger": 1.0
+      },
+      {
+        "baslangic": "2010-04-21 00:00:00",
+        "bitis": "2010-05-22 00:00:00",
+        "gun": 32,
+        "deger": 1.0
+      },
+      {
+        "baslangic": "2011-06-21 00:00:00",
+        "bitis": "2011-08-09 00:00:00",
+        "gun": 50,
+        "deger": 1.0
+      }
+    ],
+    "Sazlidere": [
+      {
+        "baslangic": "2002-01-04 00:00:00",
+        "bitis": "2002-02-17 00:00:00",
+        "gun": 45,
+        "deger": 1.0
+      },
+      {
+        "baslangic": "2003-02-01 00:00:00",
+        "bitis": "2003-05-03 00:00:00",
+        "gun": 92,
+        "deger": 1.0
+      },
+      {
+        "baslangic": "2004-03-05 00:00:00",
+        "bitis": "2004-04-15 00:00:00",
+        "gun": 42,
+        "deger": 1.0
+      },
+      {
+        "baslangic": "2006-02-12 00:00:00",
+        "bitis": "2006-04-19 00:00:00",
+        "gun": 67,
+        "deger": 1.0
+      },
+      {
+        "baslangic": "2009-11-03 00:00:00",
+        "bitis": "2010-01-29 00:00:00",
+        "gun": 88,
+        "deger": 1.0
+      },
+      {
+        "baslangic": "2010-01-30 00:00:00",
+        "bitis": "2010-04-02 00:00:00",
+        "gun": 63,
+        "deger": 1.0
+      }
+    ],
+    "Terkos": [
+      {
+        "baslangic": "2002-03-28 00:00:00",
+        "bitis": "2002-04-28 00:00:00",
+        "gun": 32,
+        "deger": 1.0
+      },
+      {
+        "baslangic": "2003-03-17 00:00:00",
+        "bitis": "2003-05-05 00:00:00",
+        "gun": 50,
+        "deger": 1.0
+      },
+      {
+        "baslangic": "2006-03-03 00:00:00",
+        "bitis": "2006-04-12 00:00:00",
+        "gun": 41,
+        "deger": 1.0
+      },
+      {
+        "baslangic": "2011-03-12 00:00:00",
+        "bitis": "2011-04-13 00:00:00",
+        "gun": 33,
+        "deger": 1.0
+      },
+      {
+        "baslangic": "2018-03-10 00:00:00",
+        "bitis": "2018-04-15 00:00:00",
+        "gun": 37,
+        "deger": 1.0
+      },
+      {
+        "baslangic": "2019-02-14 00:00:00",
+        "bitis": "2019-03-29 00:00:00",
+        "gun": 44,
+        "deger": 1.0
+      }
+    ]
+  },
+  "esikler": {
+    "sicrama": 0.05,
+    "sabit_min_gun": 30,
+    "tek_gun": 0.05
+  }
+}

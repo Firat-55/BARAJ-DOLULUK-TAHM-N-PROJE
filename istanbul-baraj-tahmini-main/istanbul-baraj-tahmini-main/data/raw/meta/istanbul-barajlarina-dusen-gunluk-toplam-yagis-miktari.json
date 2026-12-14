@@ -1,0 +1,211 @@
+{
+  "package": {
+    "author": "İSKİ",
+    "author_email": "",
+    "creator_user_id": "3d1172b5-a155-4032-91e5-254eac873088",
+    "id": "78ef6c0c-3fd0-45bd-812d-7232384a3b6d",
+    "isopen": false,
+    "license_id": "ibb-license",
+    "license_title": "Istanbul Metropolitan Municipality Open Data License",
+    "license_url": "https://data.ibb.gov.tr/license",
+    "maintainer": "İSKİ",
+    "maintainer_email": "",
+    "metadata_created": "2021-06-14T12:12:22.459905",
+    "metadata_modified": "2024-08-26T12:14:24.709691",
+    "name": "istanbul-barajlarina-dusen-gunluk-toplam-yagis-miktari",
+    "notes": "İstanbul Barajlarına düşen günlük toplam yağış (kg/m3) ve tüketim miktarlarını 10 adet baraj özelinde günlük olarak içeren veri setidir.",
+    "num_resources": 1,
+    "num_tags": 4,
+    "organization": {
+      "id": "fd2ef159-150c-4367-8fe3-8f91f1776b6c",
+      "name": "i-s-k-i",
+      "title": "İSKİ",
+      "type": "organization",
+      "description": "Established in 1981 with the İSKİ Law No. 2560, İSKİ is an independent budget institution affiliated to the Istanbul Metropolitan Municipality. The main duties of İSKİ, which is an organization affiliated to the Istanbul Metropolitan Municipality, with an independent budget and a public legal entity, according to the founding law are: To make or have the studies and projects of all kinds of facilities made, to establish or have the facilities established according to these projects, to take over and operate the established ones, to make maintenance and repairs. To prepare or have prepared the studies and projects of all kinds of facilities necessary for the collection of used water and rain water, their removal from the settlement areas and their harmless delivery to the discharge site or the utilization of these waters. To prevent the pollution of the sea, lake, river shores and underground waters of the water resources in the region with used water and industrial wastes, to prevent the activities that will lead to the loss or decrease of water in these resources, to take all kinds of technical, administrative and legal measures in these matters. To carry out the duties given to the municipalities within the service area regarding water and sewerage services and to use all kinds of authority in these matters. Purchasing and renting all kinds of movable and immovable properties, selling tools and equipment that have no economic value, establishing and operating facilities related to the services of İSKİ directly or in partnership with public and private institutions. To participate in facilities established or being established for this purpose. It is to expropriate all kinds of immovable property or to fulfill the right to use it, if the studies related to the purpose of establishment necessitate it. For more information: http://www.iski.istanbul/web",
+      "image_url": "2020-01-10-092245.387497iski.png",
+      "created": "2020-01-10T10:41:33.068661",
+      "is_organization": true,
+      "approval_status": "approved",
+      "state": "active"
+    },
+    "owner_org": "fd2ef159-150c-4367-8fe3-8f91f1776b6c",
+    "private": false,
+    "state": "active",
+    "title": "İstanbul Barajlarında Yağış ve Günlük Tüketim Verileri",
+    "type": "dataset",
+    "url": "",
+    "version": "",
+    "groups": [
+      {
+        "description": "15 milyonu aşan nüfusu ile günlük ortalama 2,5 milyon m³’ten fazla su tüketiminin gerçekleştiği İstanbul’da bütünleşik su yönetimi sağlanmaktadır. Şehir altyapısının planlaması açısından; yağmur suyundan daha fazla istifade ederek, kayıp kaçak kullanımını azaltma konularında üretilecek akıllı şehir uygulamaları iyi birer kazanım olacaktır. Çevresel izleme ve kontrol ile ilgili mevzuatların yapılandırılması ve akıllı sistemlerin kullanılması ile kaynak verimliliği sağlanabilecektir. Kişi başına düşen yeşil alan miktarının artırılma çalışmalarıyla birlikte şehrin; nesilleri küresel ölçekte yok olma tehlikesi yaşayan bitkilerin korunmasına yönelik gelişim alanı bulunmaktadır. İstanbul Evsel Atık Yakma ve Enerji Üretim Tesisi inşa çalışmaları devam etmektedir. Artan trafik yoğunluğu ve kentsel dönüşüm çalışmaları kaynaklı hava kalitesi izleme süreçlerinin geliştirilmeye ihtiyacı olduğu gözlenmiştir.",
+        "display_name": "Çevre",
+        "id": "82374c2d-1406-422f-bef4-999df068fb04",
+        "image_display_url": "",
+        "name": "cevre-hizmetleri",
+        "title": "Çevre"
+      }
+    ],
+    "resources": [
+      {
+        "cache_last_updated": null,
+        "cache_url": null,
+        "created": "2021-06-14T12:43:41.380610",
+        "datastore_active": true,
+        "datastore_contains_all_records_of_source_file": false,
+        "description": "İstanbul Barajlarına düşen günlük toplam yağış (kg/m3) ve tüketim miktarlarını 10 adet baraj özelinde günlük olarak içeren veri setidir.\r\n\r\n",
+        "format": "XLSX",
+        "hash": "",
+        "id": "762b802e-c5f9-4175-a5c1-78b892d9764b",
+        "last_modified": "2024-03-01T13:23:23.163027",
+        "metadata_modified": "2021-06-14T12:43:41.380610",
+        "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+        "mimetype_inner": null,
+        "name": "İstanbul Barajlarına Düşen Yağış Ve Günlük Tüketim Verileri",
+        "package_id": "78ef6c0c-3fd0-45bd-812d-7232384a3b6d",
+        "position": 0,
+        "resource_type": null,
+        "size": 320750,
+        "state": "active",
+        "url": "https://data.ibb.gov.tr/dataset/78ef6c0c-3fd0-45bd-812d-7232384a3b6d/resource/762b802e-c5f9-4175-a5c1-78b892d9764b/download/istanbul-barajlarnda-ya-ve-gunluk-tuketim-verileri.xlsx",
+        "url_type": "upload"
+      }
+    ],
+    "tags": [
+      {
+        "display_name": "baraj",
+        "id": "5949f0e1-8cac-44f0-a2db-ce4262b46ceb",
+        "name": "baraj",
+        "state": "active",
+        "vocabulary_id": null
+      },
+      {
+        "display_name": "iski",
+        "id": "37981ed4-4d2d-4d3c-97eb-d2be3c92d756",
+        "name": "iski",
+        "state": "active",
+        "vocabulary_id": null
+      },
+      {
+        "display_name": "oran",
+        "id": "3688f690-7d4d-4b88-b831-d9b4ef3d13ba",
+        "name": "oran",
+        "state": "active",
+        "vocabulary_id": null
+      },
+      {
+        "display_name": "yağış",
+        "id": "c89378e8-14d4-4ab9-aa49-b811eb052e99",
+        "name": "yağış",
+        "state": "active",
+        "vocabulary_id": null
+      }
+    ],
+    "extras": [],
+    "relationships_as_subject": [],
+    "relationships_as_object": []
+  },
+  "datastore_fields": [
+    {
+      "id": "_id",
+      "type": "int"
+    },
+    {
+      "id": "Tarih",
+      "type": "text",
+      "info": {
+        "notes": "",
+        "type_override": "text",
+        "label": "Tarih / Date"
+      }
+    },
+    {
+      "id": "Omerli",
+      "type": "text",
+      "info": {
+        "type_override": "text",
+        "notes": "",
+        "label": "Ömerli Barajına Düşen Günlük Yağış Oranı (%) / Daily Precipitation Rate on Ömerli Dam (%)"
+      }
+    },
+    {
+      "id": "Darlik",
+      "type": "text",
+      "info": {
+        "type_override": "text",
+        "notes": "",
+        "label": "Darlık Barajına Düşen Günlük Yağış Oranı (%) / Daily Precipitation Rate on Darlık Dam (%)"
+      }
+    },
+    {
+      "id": "Elmali",
+      "type": "text",
+      "info": {
+        "type_override": "text",
+        "notes": "",
+        "label": "Elmalı Barajına Düşen Günlük Yağış Oranı (%) / Daily Precipitation Rate on Elmalı Dam (%)"
+      }
+    },
+    {
+      "id": "Terkos",
+      "type": "text",
+      "info": {
+        "type_override": "text",
+        "notes": "",
+        "label": "Terkos Barajına Düşen Günlük Yağış Oranı (%) / Daily Precipitation Rate on Terkos Dam (%)"
+      }
+    },
+    {
+      "id": "B.cekmece",
+      "type": "text",
+      "info": {
+        "type_override": "text",
+        "notes": "",
+        "label": "Büyükçekmece Barajına Düşen Günlük Yağış Oranı (%) / Daily Precipitation Rate on Büyükçekmece Dam (%)"
+      }
+    },
+    {
+      "id": "Sazlidere",
+      "type": "text",
+      "info": {
+        "type_override": "text",
+        "notes": "",
+        "label": "Sazlıdere Barajına Düşen Günlük Yağış Oranı (%) / Daily Precipitation Rate on Sazlıdere Dam (%)"
+      }
+    },
+    {
+      "id": "Alibey",
+      "type": "text",
+      "info": {
+        "notes": "",
+        "type_override": "text",
+        "label": "Alibey Barajına Düşen Günlük Yağış Oranı (%) / Daily Precipitation Rate on Alibey Dam (%)"
+      }
+    },
+    {
+      "id": "Kazandere",
+      "type": "text",
+      "info": {
+        "notes": "",
+        "type_override": "text",
+        "label": "Kazandere Barajına Düşen Günlük Yağış Oranı (%) / Daily Precipitation Rate on Kazandere Dam (%)"
+      }
+    },
+    {
+      "id": "Pabucdere",
+      "type": "text",
+      "info": {
+        "type_override": "text",
+        "notes": "",
+        "label": "Pabuçdere Barajına Düşen Günlük Yağış Oranı (%) / Daily Precipitation Rate on Pabuçdere Dam (%)"
+      }
+    },
+    {
+      "id": "istirancalar",
+      "type": "numeric"
+    },
+    {
+      "id": "Istanbul gunluk tuketim(m3/gun)",
+      "type": "text"
+    }
+  ]
+}

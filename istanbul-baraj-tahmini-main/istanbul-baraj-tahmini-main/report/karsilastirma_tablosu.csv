@@ -1,0 +1,6 @@
+Model,Tur,MAE_Puan,RMSE_Puan,Beceri_Skoru
+Persistence (Hiçbir Şey Değişmez),Referans (Alt Sınır),8.1975,10.1845,0.0
+Mevsimsel Ortalama (2011-2020 Ay Ort.),Referans (Alt Sınır),5.1702,7.7134,0.3693
+Doğrusal Regresyon (Ana Model),Gerçek Tahmin,4.7413,6.3354,0.4216
+Random Forest (Karşılaştırma),Gerçek Tahmin (Doğrusal Olmayan),4.5752,6.8897,0.4419
+Doğrusal Regresyon (Senaryo: +Gelecek Yağış),Senaryo Analizi,3.0256,4.0683,0.6309

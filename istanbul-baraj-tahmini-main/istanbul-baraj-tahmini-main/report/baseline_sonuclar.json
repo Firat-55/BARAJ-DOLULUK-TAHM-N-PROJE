@@ -1,0 +1,55 @@
+{
+  "egitim_aylik_ort_degisim_puan": {
+    "1": 10.8408,
+    "2": 5.2843,
+    "3": 0.9837,
+    "4": -2.3845,
+    "5": -4.869,
+    "6": -7.0299,
+    "7": -8.5001,
+    "8": -8.3008,
+    "9": -4.7625,
+    "10": -2.7467,
+    "11": 2.5925,
+    "12": 14.2577
+  },
+  "metrikler": {
+    "egitim": {
+      "gun_sayisi": 3563,
+      "persistence": {
+        "mae_puan": 7.2612,
+        "rmse_puan": 9.4599
+      },
+      "mevsimsel_ortalama": {
+        "mae_puan": 4.0106,
+        "rmse_puan": 6.1977
+      }
+    },
+    "dogrulama": {
+      "gun_sayisi": 365,
+      "persistence": {
+        "mae_puan": 8.2754,
+        "rmse_puan": 10.5679
+      },
+      "mevsimsel_ortalama": {
+        "mae_puan": 6.017,
+        "rmse_puan": 7.8247
+      }
+    },
+    "test": {
+      "gun_sayisi": 749,
+      "persistence": {
+        "mae_puan": 8.1975,
+        "rmse_puan": 10.1845
+      },
+      "mevsimsel_ortalama": {
+        "mae_puan": 5.1702,
+        "rmse_puan": 7.7134
+      }
+    },
+    "tum_veri_persistence": {
+      "mae_puan": 7.4903,
+      "rmse_puan": 9.6696
+    }
+  }
+}

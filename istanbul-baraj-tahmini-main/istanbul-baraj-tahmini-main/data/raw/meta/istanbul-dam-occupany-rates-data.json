@@ -1,0 +1,154 @@
+{
+  "package": {
+    "author": "İSKİ",
+    "author_email": "",
+    "creator_user_id": "554fb34e-f098-4b3e-89b5-712b6e6e13e2",
+    "id": "19c14482-14f2-4803-b4df-4cf4c6c42016",
+    "isopen": false,
+    "license_id": "ibb-license",
+    "license_title": "Istanbul Metropolitan Municipality Open Data License",
+    "license_url": "https://data.ibb.gov.tr/license",
+    "maintainer": "İSKİ",
+    "maintainer_email": "",
+    "metadata_created": "2020-01-10T08:21:04.874883",
+    "metadata_modified": "2022-03-18T13:15:41.810558",
+    "name": "istanbul-dam-occupany-rates-data",
+    "notes": "The data set includes __daily__ changes in the occupancy rates of dams in Istanbul.\r\n\r\n__The dataset will be updated at a later date.__",
+    "num_resources": 1,
+    "num_tags": 6,
+    "organization": {
+      "id": "fd2ef159-150c-4367-8fe3-8f91f1776b6c",
+      "name": "i-s-k-i",
+      "title": "İSKİ",
+      "type": "organization",
+      "description": "Established in 1981 with the İSKİ Law No. 2560, İSKİ is an independent budget institution affiliated to the Istanbul Metropolitan Municipality. The main duties of İSKİ, which is an organization affiliated to the Istanbul Metropolitan Municipality, with an independent budget and a public legal entity, according to the founding law are: To make or have the studies and projects of all kinds of facilities made, to establish or have the facilities established according to these projects, to take over and operate the established ones, to make maintenance and repairs. To prepare or have prepared the studies and projects of all kinds of facilities necessary for the collection of used water and rain water, their removal from the settlement areas and their harmless delivery to the discharge site or the utilization of these waters. To prevent the pollution of the sea, lake, river shores and underground waters of the water resources in the region with used water and industrial wastes, to prevent the activities that will lead to the loss or decrease of water in these resources, to take all kinds of technical, administrative and legal measures in these matters. To carry out the duties given to the municipalities within the service area regarding water and sewerage services and to use all kinds of authority in these matters. Purchasing and renting all kinds of movable and immovable properties, selling tools and equipment that have no economic value, establishing and operating facilities related to the services of İSKİ directly or in partnership with public and private institutions. To participate in facilities established or being established for this purpose. It is to expropriate all kinds of immovable property or to fulfill the right to use it, if the studies related to the purpose of establishment necessitate it. For more information: http://www.iski.istanbul/web",
+      "image_url": "2020-01-10-092245.387497iski.png",
+      "created": "2020-01-10T10:41:33.068661",
+      "is_organization": true,
+      "approval_status": "approved",
+      "state": "active"
+    },
+    "owner_org": "fd2ef159-150c-4367-8fe3-8f91f1776b6c",
+    "private": false,
+    "state": "active",
+    "title": "Istanbul General Dam Occupancy Rates",
+    "type": "dataset",
+    "url": "",
+    "version": "",
+    "groups": [
+      {
+        "description": "15 milyonu aşan nüfusu ile günlük ortalama 2,5 milyon m³’ten fazla su tüketiminin gerçekleştiği İstanbul’da bütünleşik su yönetimi sağlanmaktadır. Şehir altyapısının planlaması açısından; yağmur suyundan daha fazla istifade ederek, kayıp kaçak kullanımını azaltma konularında üretilecek akıllı şehir uygulamaları iyi birer kazanım olacaktır. Çevresel izleme ve kontrol ile ilgili mevzuatların yapılandırılması ve akıllı sistemlerin kullanılması ile kaynak verimliliği sağlanabilecektir. Kişi başına düşen yeşil alan miktarının artırılma çalışmalarıyla birlikte şehrin; nesilleri küresel ölçekte yok olma tehlikesi yaşayan bitkilerin korunmasına yönelik gelişim alanı bulunmaktadır. İstanbul Evsel Atık Yakma ve Enerji Üretim Tesisi inşa çalışmaları devam etmektedir. Artan trafik yoğunluğu ve kentsel dönüşüm çalışmaları kaynaklı hava kalitesi izleme süreçlerinin geliştirilmeye ihtiyacı olduğu gözlenmiştir.",
+        "display_name": "Çevre",
+        "id": "82374c2d-1406-422f-bef4-999df068fb04",
+        "image_display_url": "",
+        "name": "cevre-hizmetleri",
+        "title": "Çevre"
+      }
+    ],
+    "resources": [
+      {
+        "cache_last_updated": null,
+        "cache_url": null,
+        "created": "2020-12-16T01:12:15.983170",
+        "datastore_active": true,
+        "datastore_contains_all_records_of_source_file": false,
+        "description": "Barajların doluluk oranlarının günlük olarak değişimlerini içermektedir.",
+        "format": "CSV",
+        "hash": "",
+        "id": "b68cbdb0-9bf5-474c-91c4-9256c07c4bdf",
+        "last_modified": "2021-05-23T03:30:27.291588",
+        "metadata_modified": "2020-12-16T01:12:15.983170",
+        "mimetype": "text/csv",
+        "mimetype_inner": null,
+        "name": "Baraj Doluluk Oranı",
+        "package_id": "19c14482-14f2-4803-b4df-4cf4c6c42016",
+        "position": 0,
+        "resource_type": null,
+        "size": 124111,
+        "state": "active",
+        "url": "https://data.ibb.gov.tr/dataset/19c14482-14f2-4803-b4df-4cf4c6c42016/resource/b68cbdb0-9bf5-474c-91c4-9256c07c4bdf/download/dam_occupancy.csv",
+        "url_type": "upload"
+      }
+    ],
+    "tags": [
+      {
+        "display_name": "baraj",
+        "id": "5949f0e1-8cac-44f0-a2db-ce4262b46ceb",
+        "name": "baraj",
+        "state": "active",
+        "vocabulary_id": null
+      },
+      {
+        "display_name": "doluluk",
+        "id": "4b9a77f1-3a6a-4e3f-af2c-8bb131b24592",
+        "name": "doluluk",
+        "state": "active",
+        "vocabulary_id": null
+      },
+      {
+        "display_name": "istanbul",
+        "id": "f7f1c61a-870c-4145-af64-c75d89495962",
+        "name": "istanbul",
+        "state": "active",
+        "vocabulary_id": null
+      },
+      {
+        "display_name": "oran",
+        "id": "3688f690-7d4d-4b88-b831-d9b4ef3d13ba",
+        "name": "oran",
+        "state": "active",
+        "vocabulary_id": null
+      },
+      {
+        "display_name": "çevre",
+        "id": "726efbea-84ee-4458-97d1-ce840abba89d",
+        "name": "çevre",
+        "state": "active",
+        "vocabulary_id": null
+      },
+      {
+        "display_name": "İSKİ",
+        "id": "06bdec69-38a5-4674-88ea-ba19aa586650",
+        "name": "İSKİ",
+        "state": "active",
+        "vocabulary_id": null
+      }
+    ],
+    "extras": [],
+    "relationships_as_subject": [],
+    "relationships_as_object": []
+  },
+  "datastore_fields": [
+    {
+      "id": "_id",
+      "type": "int"
+    },
+    {
+      "id": "DATE",
+      "type": "varchar",
+      "info": {
+        "notes": "TR: Ölçümün yapıldığı tarih bilgisini içerir.\r\nEN: It contains the date of measurement.",
+        "type_override": "numeric",
+        "label": "Tarih"
+      }
+    },
+    {
+      "id": "GENERAL_DAM_OCCUPANCY_RATE",
+      "type": "float8",
+      "info": {
+        "notes": "TR: Ölçümün yapılma anındaki baraj kapasitesinin doluluk oran bilgisini içerir(%).\r\nEN: It contains the occupancy rate information of the dam capacity at the time of measurement(%).",
+        "type_override": "numeric",
+        "label": "Baraj Doluluk Oranı"
+      }
+    },
+    {
+      "id": "GENERAL_DAM_RESERVED_WATER",
+      "type": "float8",
+      "info": {
+        "notes": "TR: Ölçüm yapılma anındaki su rezervinin miktarı bilgisini içerir(milyon m³).\r\nEN: It contains information on the amount of water reserve at the time of measurement(million m³).",
+        "type_override": "numeric",
+        "label": "Baraj Rezerv Miktarı"
+      }
+    }
+  ]
+}

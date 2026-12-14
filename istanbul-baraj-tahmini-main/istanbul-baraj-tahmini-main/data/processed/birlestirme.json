@@ -1,0 +1,62 @@
+{
+  "doluluk_aralik": [
+    "2000-10-23 00:00:00",
+    "2024-02-19 00:00:00"
+  ],
+  "yagis_aralik": [
+    "2011-01-01 00:00:00",
+    "2024-02-18 00:00:00"
+  ],
+  "cakisan_aralik": [
+    "2011-01-01 00:00:00",
+    "2024-02-18 00:00:00"
+  ],
+  "cakisan_gun": 4797,
+  "doluluk_nan_hucre": {
+    "sifir": 211,
+    "tek_gun_sicrama": 29,
+    "sabit_seri": 1326,
+    "tum_satir_hatali": 10
+  },
+  "model_veri_nan": {
+    "doluluk_omerli": 0,
+    "doluluk_darlik": 0,
+    "doluluk_terkos": 0,
+    "doluluk_buyukcekmece": 0,
+    "doluluk_buyuk_dort": 0,
+    "doluluk_istanbul_geneli": 0,
+    "yagis_omerli_mm": 0,
+    "yagis_darlik_mm": 0,
+    "yagis_terkos_mm": 0,
+    "yagis_buyukcekmece_mm": 0,
+    "yagis_10_baraj_ort_mm": 0,
+    "tuketim_m3_gun": 4
+  },
+  "model_veri_sutunlar": [
+    "doluluk_omerli",
+    "doluluk_darlik",
+    "doluluk_terkos",
+    "doluluk_buyukcekmece",
+    "doluluk_buyuk_dort",
+    "doluluk_istanbul_geneli",
+    "yagis_omerli_mm",
+    "yagis_darlik_mm",
+    "yagis_terkos_mm",
+    "yagis_buyukcekmece_mm",
+    "yagis_10_baraj_ort_mm",
+    "tuketim_m3_gun"
+  ],
+  "doluluk_temiz_nan": {
+    "Alibey": 211,
+    "Buyukcekmece": 1,
+    "Darlik": 1,
+    "Elmali": 381,
+    "Istrancalar": 634,
+    "Kazandere": 142,
+    "Omerli": 1,
+    "Pabucdere": 203,
+    "Sazlidere": 1,
+    "Terkos": 1,
+    "istanbul_geneli": 1
+  }
+}

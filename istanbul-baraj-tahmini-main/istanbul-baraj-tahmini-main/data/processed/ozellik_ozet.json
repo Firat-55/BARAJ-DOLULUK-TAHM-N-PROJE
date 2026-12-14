@@ -1,0 +1,26 @@
+{
+  "aralik": [
+    "2011-04-01 00:00:00",
+    "2024-01-19 00:00:00"
+  ],
+  "toplam_satir": 4677,
+  "kume_dagilimi": {
+    "egitim": 3563,
+    "test": 749,
+    "dogrulama": 365
+  },
+  "sutunlar": [
+    "doluluk_mevcut",
+    "doluluk_degisim_onceki_30g",
+    "yagis_7g_mm",
+    "yagis_30g_mm",
+    "yagis_90g_mm",
+    "tuketim_30g_ort",
+    "mevsim_sin",
+    "mevsim_cos",
+    "senaryo_gelecek_30g_yagis_mm",
+    "hedef_doluluk_30g",
+    "hedef_degisim_30g",
+    "kume"
+  ]
+}
